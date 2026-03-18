@@ -16,7 +16,7 @@ int main(){
     int player1PointVal = 18;
     int player2PointVal = 23;
     //Abs valuing
-    std::cout << abs(player1PointVal-player2PointVal); 
+    std::cout << abs(player1PointVal-player2PointVal) << '\n'; 
 
     // Problem 2 
     
@@ -24,7 +24,7 @@ int main(){
     float distFromWall =50; 
     float signElevation = 23;
     //Hypotenuse
-    std::cout << hypot(distFromWall, signElevation); 
+    std::cout << hypot(distFromWall, signElevation) << '\n'; 
 
     //Problem 3 
     //Define points
@@ -33,6 +33,8 @@ int main(){
     std::vector<int> markerC = {-3, 20};
     //angle math
     float angleB = asin(abs(markerA[1]-markerC[1])/abs(markerA[0]-markerB[0])) * (180/3.14159265);
+
+    std::cout << angleB << '\n';
     
 
 
